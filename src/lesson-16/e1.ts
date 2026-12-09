@@ -16,7 +16,7 @@
   //   },
   //   {
   //     name: 'Laptop',
-  //     weight: 12,
+  //     weight: 9,
   //   },
   // ]
   // class Backpack {
@@ -27,6 +27,10 @@
   //     return this.#weight
   //   }
   //   set weight(newValue) {
+  //     if (newValue > 10)
+  //       throw new Error(`Backpack weight should not exceed 10kg!`)
+  //     if (newValue < 0)
+  //       throw new Error(`Backpack weight should be greater or equal 0!`)
   //     this.#weight = newValue
   //   }
   //   get items(): Item[] {
@@ -200,6 +204,11 @@
   //       if (ingredient.quantity < recipeItem.quantity) {
   //         throw new Error(`Not enough ${recipeItem.name} in inventory!`)
   //       }
+  //     }
+  //     for (const recipeItem of recipe) {
+  //       let ingredient = this.ingridients.find(
+  //         (el) => el.name === recipeItem.name,
+  //       )
   //       ingredient!.quantity -= recipeItem.quantity
   //     }
   //     this.#orders.push({
