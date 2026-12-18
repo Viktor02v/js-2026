@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson-18 / E7</title>
+    <link rel="stylesheet" href="../../assets/css/field.css" />
+    <link rel="stylesheet" href="../../assets/css/lesson-18/e7.css" />
+    <script src="../../js/lesson-18/e7.js" defer></script>
+  </head>
+  <body>
+    <div class="brochure">
+      <h2 class="brochure__menu">Menu:</h2>
+      <div class="brochure__field field">
+        <label class="field__label" for="transport">Transport :</label>
+        <select class="field__input" name="transport" id="transport">
+          <option value="vehicle">Vehicle</option>
+          <option value="bus">Bus</option>
+          <option value="plane">Plane</option>
+        </select>
+      </div>
+
+      <hr />
+
+      <div class="brochure__field field">
+        <label class="field__label">Food:</label>
+        <div class="field__checkbox-group">
+          <div class="field__checkbox-item">
+            <label class="field__label" for="breakfast">Breakfast</label>
+            <input id="breakfast" class="field__checkbox" type="checkbox" />
+          </div>
+          <div class="field__checkbox-item">
+            <label class="field__label" for="lunch">Lunch</label>
+            <input id="lunch" class="field__checkbox" type="checkbox" />
+          </div>
+          <div class="field__checkbox-item">
+            <label class="field__label" for="dinner">Dinner</label>
+            <input id="dinner" class="field__checkbox" type="checkbox" />
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="brochure__field field">
+        <label class="field__label">Guide:</label>
+        <div class="field__radiobtn-group">
+          <div class="field__radiobtn-item">
+            <label class="field__label" for="guide-1">Guide #1</label>
+            <input
+              id="guide-1"
+              type="radio"
+              class="field__radiobtn"
+              name="guide"
+              value="guide-1"
+            />
+          </div>
+          <div class="field__radiobtn-item">
+            <label class="field__label" for="guide-2">Guide #2</label>
+            <input
+              id="guide-2"
+              type="radio"
+              class="field__radiobtn"
+              name="guide"
+              value="guide-2"
+            />
+          </div>
+          <div class="field__radiobtn-item">
+            <label class="field__label" for="guide-3">Guide #3</label>
+            <input
+              id="guide-3"
+              type="radio"
+              class="field__radiobtn"
+              name="guide"
+              value="guide-3"
+            />
+          </div>
+        </div>
+      </div>
+
+      <span id="total">Total:</span>
+    </div>
+  </body>
+</html>

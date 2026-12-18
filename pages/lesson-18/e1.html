@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson-18 / E1</title>
+    <link rel="stylesheet" href="../../assets/css/lesson-18/e1.css" />
+    <link rel="stylesheet" href="../../assets/css/field.css" />
+    <link rel="stylesheet" href="../../assets/css/button.css" />
+    <script src="../../js/lesson-18/e1.js" defer></script>
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calculator__top">
+        <div class="calculator__field field">
+          <label class="field__label" for="firstNumber">First Number :</label>
+          <input class="field__input" id="firstNumber" type="text" value="0" />
+        </div>
+
+        <div class="calculator__field field">
+          <label class="field__label" for="secondNumber">Second Number :</label>
+          <input class="field__input" id="secondNumber" type="text" value="0" />
+        </div>
+
+        <div class="calculator__buttons buttons">
+          <button id="add" aria-label="Add Button" class="button">Add</button>
+          <button id="deduce" aria-label="Deduce Button" class="button">
+            Deduce
+          </button>
+          <button id="multiply" aria-label="Multiply Button" class="button">
+            Multiply
+          </button>
+          <button id="divide" aria-label="Divide Button" class="button">
+            Divide
+          </button>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="calculator__field field">
+        <label class="field__label" for="result">Result :</label>
+        <input
+          class="field__input"
+          id="result"
+          disabled
+          type="text"
+          value="0"
+        />
+      </div>
+    </div>
+  </body>
+</html>

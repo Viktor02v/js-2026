@@ -5,6 +5,18 @@
   "files.associations": {
     "*.css": "css"
   },
+  "liveSassCompile.settings.generateMap": false,
+  "liveSassCompile.settings.formats": [
+    {
+      "format": "expanded",
+      "autoprefix": "last 5 versions",
+      "extensionName": ".css",
+      "savePath": null,
+      "savePathReplacementPairs": {
+        "/style/": "/css/"
+      }
+    }
+  ],
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson-18 / E2</title>
+    <link rel="stylesheet" href="../../assets/css/lesson-18/e1.css" />
+    <link rel="stylesheet" href="../../assets/css/field.css" />
+    <link rel="stylesheet" href="../../assets/css/button.css" />
+    <script src="../../js/lesson-18/e2.js" defer></script>
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calculator__top">
+        <div class="calculator__field field">
+          <label class="field__label" for="uanSum">Amount In UAN :</label>
+          <input class="field__input" id="uanSum" type="number" value="0" />
+        </div>
+
+        <div class="calculator__buttons buttons">
+          <button id="convertBtn" aria-label="Convert Button" class="button">
+            Convert
+          </button>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="calculator__field field">
+        <label class="field__label" for="resultInEur">Result In EUR :</label>
+        <input
+          disabled
+          class="field__input"
+          id="resultInEur"
+          type="number"
+          value="0"
+        />
+      </div>
+
+      <div class="calculator__field field">
+        <label class="field__label" for="resultInUsd">Result In USD :</label>
+        <input
+          disabled
+          class="field__input"
+          id="resultInUsd"
+          type="number"
+          value="0"
+        />
+      </div>
+    </div>
+  </body>
+</html>

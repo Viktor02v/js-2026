@@ -1,0 +1,33 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.field__label {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.field:not(:last-child) {
+  margin-bottom: 16px;
+}
+.field__input {
+  padding: 8px;
+}
+.field__input--result {
+  margin-top: 16px;
+}
+.field__checkbox-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 16px;
+}
+.field__checkbox-item {
+  display: flex;
+  align-items: center;
+}
+.field__checkbox {
+  width: 16px;
+  height: 16px;
+}
